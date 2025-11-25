@@ -1,0 +1,1 @@
+Leaked Coordinates of Capivity="SGludDogWW91ciBFbmdsaXNoIFRlYWNoZXJzIFRvbGQgWW91IFRvIE5vdCBVc2UgVGhpcyBBcyBBIFNvdXJjZQ=="
